@@ -1,0 +1,7 @@
+Terna Estudio - Brand Center
+
+Contenido: index.html, Terna_Logotipo.jpg, Terna_Portafolio.pdf
+Mantener los tres archivos en la misma carpeta.
+
+Netlify Drop: entra a app.netlify.com/drop y arrastra esta carpeta (descomprimida).
+GitHub Pages: sube los tres archivos a un repositorio y activa Pages en Settings > Pages.
